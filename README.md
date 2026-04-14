@@ -145,7 +145,7 @@ src/
 
 ---
 
-##
+## 📝 Notas
 
 - ✅ **BDD em português**: Feature files legíveis no padrão Gherkin
 - ✅ **Page Objects**: Seletores centralizados, fácil manutenção
